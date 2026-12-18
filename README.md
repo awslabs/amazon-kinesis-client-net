@@ -149,6 +149,9 @@ be language-agnostic, while providing identical features and similar parallel pr
 all languages.
 
 ## Release Notes
+### Release 4.2.1 (December 17, 2026)
+* [#314](https://github.com/awslabs/amazon-kinesis-client-net/pull/314) Upgrade amazon-kinesis-client to 3.5.4 and regenerate pom.xml from the runtime dependencies of amazon-kinesis-client-multilang 3.5.4
+
 ### Release 4.2.0 (October 20, 2026)
 * [#306](https://github.com/awslabs/amazon-kinesis-client-net/pull/306)
   * Upgrade amazon-kinesis-client from 3.1.3 to 3.5.3
