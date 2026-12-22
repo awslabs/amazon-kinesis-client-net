@@ -59,7 +59,7 @@ jobs:
       matrix:
         dotnet-version: [ "6.0.x" ]
         jdk-version: ${{ github.event_name == 'pull_request_target' && contains(github.event.pull_request.labels.*.name, 'more-tests') && fromJSON('["8", "11", "17", "21", "25"]') || fromJSON('["8", "11"]') }}
-        os: [ ubuntu-latest, macOS-latest, windows-latest ]
+        os: ${{ github.event_name == 'pull_request_target' && contains(github.event.pull_request.labels.*.name, 'more-tests') && fromJSON('["ubuntu-latest", "macOS-latest", "windows-latest"]') || fromJSON('["ubuntu-latest", "windows-latest"]') }}
 
     steps:
       # For pull_request_target, checkout PR head instead of merge commit
